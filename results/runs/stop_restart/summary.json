@@ -1,0 +1,34 @@
+{
+  "source": "samples\\stop_restart.mp4",
+  "frames": 750,
+  "mode": "calibrated (mm/s)",
+  "unit": "mm/s",
+  "total_count": 11,
+  "view_size": [
+    600,
+    250
+  ],
+  "frame_size": [
+    960,
+    540
+  ],
+  "timing": {
+    "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+    "proc_ms_mean": 43.48,
+    "proc_ms_p95": 56.55,
+    "proc_fps": 23.0,
+    "loop_ms_mean": 79.91,
+    "loop_ms_p95": 104.23,
+    "loop_fps": 12.5,
+    "stage_ms_mean": {
+      "rectify": 2.66,
+      "detect": 27.49,
+      "belt_flow": 11.98,
+      "tracking": 1.35
+    }
+  },
+  "outputs": {
+    "dir": "outputs\\stop_restart",
+    "video": "outputs\\stop_restart\\annotated.mp4"
+  }
+}

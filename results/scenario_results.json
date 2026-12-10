@@ -1,0 +1,3793 @@
+{
+  "main": {
+    "normal": {
+      "scenario": "normal",
+      "seed": 11,
+      "frames_evaluated": 600,
+      "duration_s": 23.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 12,
+        "predicted_count": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "single": {
+            "gt": 12,
+            "detected": 12,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 12,
+          "predicted_count": 12,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 12,
+              "detected": 12,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 575,
+          "mae": 1.11,
+          "median_ae": 0.99,
+          "p90_ae": 2.24,
+          "rmse": 1.41,
+          "bias": -0.57
+        },
+        "steady": {
+          "n": 575,
+          "mae": 1.11,
+          "median_ae": 0.99,
+          "p90_ae": 2.24,
+          "rmse": 1.41,
+          "bias": -0.57
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.74,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 2507,
+          "mae": 1.43,
+          "median_ae": 0.84,
+          "p90_ae": 3.14,
+          "rmse": 2.41,
+          "bias": -0.22
+        },
+        "steady": {
+          "n": 2507,
+          "mae": 1.43,
+          "median_ae": 0.84,
+          "p90_ae": 3.14,
+          "rmse": 2.41,
+          "bias": -0.22
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.96,
+        "within_5pct": 0.9793,
+        "within_10pct": 0.9972,
+        "slipping_objects": {
+          "n": 222,
+          "gt_mean_belt_minus_object": 12.38,
+          "est_mean_belt_minus_object": 12.29,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 57.36,
+        "proc_ms_p95": 87.94,
+        "proc_fps": 17.4,
+        "loop_ms_mean": 100.13,
+        "loop_ms_p95": 154.06,
+        "loop_fps": 10.0,
+        "stage_ms_mean": {
+          "rectify": 2.9,
+          "detect": 37.93,
+          "belt_flow": 14.98,
+          "tracking": 1.54
+        }
+      }
+    },
+    "variable_speed": {
+      "scenario": "variable_speed",
+      "seed": 12,
+      "frames_evaluated": 750,
+      "duration_s": 29.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 16,
+        "predicted_count": 16,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "single": {
+            "gt": 16,
+            "detected": 16,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 17,
+          "predicted_count": 17,
+          "tp": 17,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 17,
+              "detected": 17,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 725,
+          "mae": 1.92,
+          "median_ae": 1.52,
+          "p90_ae": 4.17,
+          "rmse": 2.48,
+          "bias": -0.75
+        },
+        "steady": {
+          "n": 398,
+          "mae": 1.1,
+          "median_ae": 0.9,
+          "p90_ae": 2.26,
+          "rmse": 1.41,
+          "bias": -0.34
+        },
+        "changing": {
+          "n": 327,
+          "mae": 2.91,
+          "median_ae": 2.65,
+          "p90_ae": 5.27,
+          "rmse": 3.34,
+          "bias": -1.25
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 1.32,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 3006,
+          "mae": 3.99,
+          "median_ae": 2.52,
+          "p90_ae": 9.84,
+          "rmse": 5.5,
+          "bias": -0.93
+        },
+        "steady": {
+          "n": 1656,
+          "mae": 1.34,
+          "median_ae": 0.81,
+          "p90_ae": 2.95,
+          "rmse": 2.3,
+          "bias": -0.3
+        },
+        "changing": {
+          "n": 1350,
+          "mae": 7.23,
+          "median_ae": 7.76,
+          "p90_ae": 10.59,
+          "rmse": 7.81,
+          "bias": -1.7
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 2.8,
+        "within_5pct": 0.7824,
+        "within_10pct": 0.976,
+        "slipping_objects": {
+          "n": 395,
+          "gt_mean_belt_minus_object": 12.25,
+          "est_mean_belt_minus_object": 10.41,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 48.63,
+        "proc_ms_p95": 66.34,
+        "proc_fps": 20.6,
+        "loop_ms_mean": 87.86,
+        "loop_ms_p95": 112.54,
+        "loop_fps": 11.4,
+        "stage_ms_mean": {
+          "rectify": 2.95,
+          "detect": 30.8,
+          "belt_flow": 13.37,
+          "tracking": 1.51
+        }
+      }
+    },
+    "stop_restart": {
+      "scenario": "stop_restart",
+      "seed": 13,
+      "frames_evaluated": 750,
+      "duration_s": 29.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 10,
+        "predicted_count": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "single": {
+            "gt": 10,
+            "detected": 10,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 11,
+          "predicted_count": 11,
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 11,
+              "detected": 11,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 725,
+          "mae": 2.58,
+          "median_ae": 1.31,
+          "p90_ae": 8.26,
+          "rmse": 4.08,
+          "bias": -0.52
+        },
+        "steady": {
+          "n": 398,
+          "mae": 1.12,
+          "median_ae": 0.87,
+          "p90_ae": 2.33,
+          "rmse": 1.44,
+          "bias": -0.48
+        },
+        "changing": {
+          "n": 167,
+          "mae": 7.36,
+          "median_ae": 7.68,
+          "p90_ae": 11.56,
+          "rmse": 8.05,
+          "bias": -0.79
+        },
+        "stopped": {
+          "n": 164,
+          "mae": 1.26,
+          "median_ae": 0.89,
+          "p90_ae": 2.74,
+          "rmse": 1.77,
+          "bias": -0.25
+        },
+        "stopped_settled": {
+          "n": 138,
+          "mae": 1.09,
+          "median_ae": 0.81,
+          "p90_ae": 2.47,
+          "rmse": 1.44,
+          "bias": -0.57
+        },
+        "mape_pct_when_running": 2.77,
+        "status_accuracy": 0.9531,
+        "status_transitions": [
+          {
+            "gt_event": "RUNNING->STOPPED",
+            "t": 10.0,
+            "latency_s": 0.32
+          },
+          {
+            "gt_event": "STOPPED->RUNNING",
+            "t": 14.04,
+            "latency_s": 0.36
+          },
+          {
+            "gt_event": "RUNNING->STOPPED",
+            "t": 23.52,
+            "latency_s": 0.36
+          },
+          {
+            "gt_event": "STOPPED->RUNNING",
+            "t": 26.04,
+            "latency_s": 0.32
+          }
+        ]
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 2759,
+          "mae": 5.19,
+          "median_ae": 1.15,
+          "p90_ae": 18.78,
+          "rmse": 9.55,
+          "bias": 0.02
+        },
+        "steady": {
+          "n": 1602,
+          "mae": 1.66,
+          "median_ae": 0.88,
+          "p90_ae": 3.31,
+          "rmse": 3.18,
+          "bias": -0.44
+        },
+        "changing": {
+          "n": 578,
+          "mae": 18.75,
+          "median_ae": 18.32,
+          "p90_ae": 28.07,
+          "rmse": 19.97,
+          "bias": 1.01
+        },
+        "stopped": {
+          "n": 593,
+          "mae": 1.64,
+          "median_ae": 0.76,
+          "p90_ae": 2.76,
+          "rmse": 3.62,
+          "bias": 0.51
+        },
+        "stopped_settled": {
+          "n": 502,
+          "mae": 0.87,
+          "median_ae": 0.68,
+          "p90_ae": 1.97,
+          "rmse": 1.14,
+          "bias": -0.45
+        },
+        "mape_pct_when_running": 6.32,
+        "within_5pct": 0.7605,
+        "within_10pct": 0.7891,
+        "slipping_objects": {
+          "n": 546,
+          "gt_mean_belt_minus_object": 10.4,
+          "est_mean_belt_minus_object": 10.26,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 43.48,
+        "proc_ms_p95": 56.55,
+        "proc_fps": 23.0,
+        "loop_ms_mean": 79.91,
+        "loop_ms_p95": 104.23,
+        "loop_fps": 12.5,
+        "stage_ms_mean": {
+          "rectify": 2.66,
+          "detect": 27.49,
+          "belt_flow": 11.98,
+          "tracking": 1.35
+        }
+      }
+    },
+    "close_spacing": {
+      "scenario": "close_spacing",
+      "seed": 14,
+      "frames_evaluated": 600,
+      "duration_s": 23.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 27,
+        "predicted_count": 27,
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "single": {
+            "gt": 27,
+            "detected": 27,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 28,
+          "predicted_count": 28,
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 28,
+              "detected": 28,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 575,
+          "mae": 1.11,
+          "median_ae": 0.96,
+          "p90_ae": 2.24,
+          "rmse": 1.37,
+          "bias": -0.54
+        },
+        "steady": {
+          "n": 575,
+          "mae": 1.11,
+          "median_ae": 0.96,
+          "p90_ae": 2.24,
+          "rmse": 1.37,
+          "bias": -0.54
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.65,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 4923,
+          "mae": 1.29,
+          "median_ae": 0.78,
+          "p90_ae": 2.83,
+          "rmse": 2.24,
+          "bias": -0.07
+        },
+        "steady": {
+          "n": 4923,
+          "mae": 1.29,
+          "median_ae": 0.78,
+          "p90_ae": 2.83,
+          "rmse": 2.24,
+          "bias": -0.07
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.76,
+        "within_5pct": 0.9876,
+        "within_10pct": 0.9984
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 52.13,
+        "proc_ms_p95": 74.3,
+        "proc_fps": 19.2,
+        "loop_ms_mean": 95.87,
+        "loop_ms_p95": 125.12,
+        "loop_fps": 10.4,
+        "stage_ms_mean": {
+          "rectify": 2.73,
+          "detect": 34.16,
+          "belt_flow": 12.41,
+          "tracking": 2.83
+        }
+      }
+    },
+    "touching_overlap": {
+      "scenario": "touching_overlap",
+      "seed": 15,
+      "frames_evaluated": 750,
+      "duration_s": 29.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 22,
+        "predicted_count": 22,
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "overlap": {
+            "gt": 8,
+            "detected": 8,
+            "recall": 1.0
+          },
+          "touching": {
+            "gt": 6,
+            "detected": 6,
+            "recall": 1.0
+          },
+          "single": {
+            "gt": 8,
+            "detected": 8,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 24,
+          "predicted_count": 24,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "overlap": {
+              "gt": 10,
+              "detected": 10,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 6,
+              "detected": 6,
+              "recall": 1.0
+            },
+            "single": {
+              "gt": 8,
+              "detected": 8,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 725,
+          "mae": 1.05,
+          "median_ae": 0.87,
+          "p90_ae": 2.29,
+          "rmse": 1.32,
+          "bias": -0.57
+        },
+        "steady": {
+          "n": 725,
+          "mae": 1.05,
+          "median_ae": 0.87,
+          "p90_ae": 2.29,
+          "rmse": 1.32,
+          "bias": -0.57
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.7,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 4517,
+          "mae": 2.77,
+          "median_ae": 1.11,
+          "p90_ae": 6.14,
+          "rmse": 6.53,
+          "bias": -0.41
+        },
+        "steady": {
+          "n": 4517,
+          "mae": 2.77,
+          "median_ae": 1.11,
+          "p90_ae": 6.14,
+          "rmse": 6.53,
+          "bias": -0.41
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 1.85,
+        "within_5pct": 0.9199,
+        "within_10pct": 0.9681
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 49.32,
+        "proc_ms_p95": 68.94,
+        "proc_fps": 20.3,
+        "loop_ms_mean": 88.24,
+        "loop_ms_p95": 116.8,
+        "loop_fps": 11.3,
+        "stage_ms_mean": {
+          "rectify": 2.62,
+          "detect": 32.79,
+          "belt_flow": 12.19,
+          "tracking": 1.72
+        }
+      }
+    },
+    "colors_sizes": {
+      "scenario": "colors_sizes",
+      "seed": 16,
+      "frames_evaluated": 650,
+      "duration_s": 25.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 15,
+        "predicted_count": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 1,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 0.9333,
+        "f1": 0.9655,
+        "recall_by_group": {
+          "single": {
+            "gt": 15,
+            "detected": 14,
+            "recall": 0.9333
+          }
+        },
+        "missed": [
+          {
+            "gt_id": 14,
+            "t": 22.29,
+            "group": ""
+          }
+        ],
+        "false": [],
+        "raw": {
+          "gt_count": 16,
+          "predicted_count": 15,
+          "tp": 15,
+          "fp": 0,
+          "fn": 1,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.9677,
+          "recall_by_group": {
+            "single": {
+              "gt": 16,
+              "detected": 15,
+              "recall": 0.9375
+            }
+          },
+          "missed": [
+            {
+              "gt_id": 14,
+              "t": 22.29,
+              "group": ""
+            }
+          ],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 25.36s (video end 25.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 625,
+          "mae": 1.03,
+          "median_ae": 0.87,
+          "p90_ae": 2.11,
+          "rmse": 1.29,
+          "bias": -0.32
+        },
+        "steady": {
+          "n": 625,
+          "mae": 1.03,
+          "median_ae": 0.87,
+          "p90_ae": 2.11,
+          "rmse": 1.29,
+          "bias": -0.32
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.68,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 2734,
+          "mae": 1.48,
+          "median_ae": 0.83,
+          "p90_ae": 3.32,
+          "rmse": 2.67,
+          "bias": -0.23
+        },
+        "steady": {
+          "n": 2734,
+          "mae": 1.48,
+          "median_ae": 0.83,
+          "p90_ae": 3.32,
+          "rmse": 2.67,
+          "bias": -0.23
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 0.99,
+        "within_5pct": 0.97,
+        "within_10pct": 0.9982,
+        "slipping_objects": {
+          "n": 129,
+          "gt_mean_belt_minus_object": 15.14,
+          "est_mean_belt_minus_object": 14.87,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 46.22,
+        "proc_ms_p95": 82.54,
+        "proc_fps": 21.6,
+        "loop_ms_mean": 82.83,
+        "loop_ms_p95": 144.52,
+        "loop_fps": 12.1,
+        "stage_ms_mean": {
+          "rectify": 2.43,
+          "detect": 30.27,
+          "belt_flow": 12.24,
+          "tracking": 1.28
+        }
+      }
+    },
+    "lighting": {
+      "scenario": "lighting",
+      "seed": 17,
+      "frames_evaluated": 750,
+      "duration_s": 29.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 17,
+        "predicted_count": 17,
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_by_group": {
+          "single": {
+            "gt": 13,
+            "detected": 13,
+            "recall": 1.0
+          },
+          "touching": {
+            "gt": 4,
+            "detected": 4,
+            "recall": 1.0
+          }
+        },
+        "missed": [],
+        "false": [],
+        "raw": {
+          "gt_count": 17,
+          "predicted_count": 17,
+          "tp": 17,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 13,
+              "detected": 13,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 4,
+              "detected": 4,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 725,
+          "mae": 1.64,
+          "median_ae": 1.18,
+          "p90_ae": 3.21,
+          "rmse": 2.51,
+          "bias": -0.89
+        },
+        "steady": {
+          "n": 725,
+          "mae": 1.64,
+          "median_ae": 1.18,
+          "p90_ae": 3.21,
+          "rmse": 2.51,
+          "bias": -0.89
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 1.09,
+        "status_accuracy": 1.0,
+        "status_transitions": []
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 3423,
+          "mae": 2.19,
+          "median_ae": 1.16,
+          "p90_ae": 4.95,
+          "rmse": 3.88,
+          "bias": -0.5
+        },
+        "steady": {
+          "n": 3423,
+          "mae": 2.19,
+          "median_ae": 1.16,
+          "p90_ae": 4.95,
+          "rmse": 3.88,
+          "bias": -0.5
+        },
+        "changing": {
+          "n": 0
+        },
+        "stopped": {
+          "n": 0
+        },
+        "stopped_settled": {
+          "n": 0
+        },
+        "mape_pct_when_running": 1.46,
+        "within_5pct": 0.9451,
+        "within_10pct": 0.9871,
+        "slipping_objects": {
+          "n": 88,
+          "gt_mean_belt_minus_object": 13.07,
+          "est_mean_belt_minus_object": 13.16,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 50.15,
+        "proc_ms_p95": 80.77,
+        "proc_fps": 19.9,
+        "loop_ms_mean": 88.06,
+        "loop_ms_p95": 138.63,
+        "loop_fps": 11.4,
+        "stage_ms_mean": {
+          "rectify": 2.72,
+          "detect": 31.79,
+          "belt_flow": 14.03,
+          "tracking": 1.6
+        }
+      }
+    },
+    "full_demo": {
+      "scenario": "full_demo",
+      "seed": 42,
+      "frames_evaluated": 1250,
+      "duration_s": 49.96,
+      "mode": "calibrated (mm/s)",
+      "counting": {
+        "gt_count": 31,
+        "predicted_count": 30,
+        "tp": 30,
+        "fp": 0,
+        "fn": 1,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 0.9677,
+        "f1": 0.9836,
+        "recall_by_group": {
+          "single": {
+            "gt": 17,
+            "detected": 17,
+            "recall": 1.0
+          },
+          "touching": {
+            "gt": 8,
+            "detected": 8,
+            "recall": 1.0
+          },
+          "overlap": {
+            "gt": 6,
+            "detected": 5,
+            "recall": 0.8333
+          }
+        },
+        "missed": [
+          {
+            "gt_id": 17,
+            "t": 28.18,
+            "group": "overlap"
+          }
+        ],
+        "false": [],
+        "raw": {
+          "gt_count": 32,
+          "predicted_count": 31,
+          "tp": 31,
+          "fp": 0,
+          "fn": 1,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 0.9688,
+          "f1": 0.9841,
+          "recall_by_group": {
+            "single": {
+              "gt": 18,
+              "detected": 18,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 8,
+              "detected": 8,
+              "recall": 1.0
+            },
+            "overlap": {
+              "gt": 6,
+              "detected": 5,
+              "recall": 0.8333
+            }
+          },
+          "missed": [
+            {
+              "gt_id": 17,
+              "t": 28.18,
+              "group": "overlap"
+            }
+          ],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 1225,
+          "mae": 2.43,
+          "median_ae": 1.64,
+          "p90_ae": 4.9,
+          "rmse": 3.78,
+          "bias": -1.17
+        },
+        "steady": {
+          "n": 796,
+          "mae": 1.58,
+          "median_ae": 1.24,
+          "p90_ae": 3.26,
+          "rmse": 2.11,
+          "bias": -0.76
+        },
+        "changing": {
+          "n": 343,
+          "mae": 4.38,
+          "median_ae": 2.97,
+          "p90_ae": 9.28,
+          "rmse": 6.2,
+          "bias": -2.34
+        },
+        "stopped": {
+          "n": 88,
+          "mae": 2.6,
+          "median_ae": 2.25,
+          "p90_ae": 5.81,
+          "rmse": 3.29,
+          "bias": -0.27
+        },
+        "stopped_settled": {
+          "n": 75,
+          "mae": 2.38,
+          "median_ae": 2.1,
+          "p90_ae": 5.41,
+          "rmse": 2.99,
+          "bias": -0.68
+        },
+        "mape_pct_when_running": 2.01,
+        "status_accuracy": 0.9845,
+        "status_transitions": [
+          {
+            "gt_event": "RUNNING->STOPPED",
+            "t": 17.52,
+            "latency_s": 0.4
+          },
+          {
+            "gt_event": "STOPPED->RUNNING",
+            "t": 21.04,
+            "latency_s": 0.36
+          }
+        ]
+      },
+      "object_speed": {
+        "unit": "mm/s",
+        "all": {
+          "n": 6195,
+          "mae": 4.61,
+          "median_ae": 2.23,
+          "p90_ae": 11.94,
+          "rmse": 7.49,
+          "bias": -0.65
+        },
+        "steady": {
+          "n": 4019,
+          "mae": 2.39,
+          "median_ae": 1.39,
+          "p90_ae": 5.3,
+          "rmse": 4.42,
+          "bias": -0.3
+        },
+        "changing": {
+          "n": 1773,
+          "mae": 10.1,
+          "median_ae": 8.22,
+          "p90_ae": 19.83,
+          "rmse": 12.17,
+          "bias": -1.7
+        },
+        "stopped": {
+          "n": 411,
+          "mae": 2.73,
+          "median_ae": 1.51,
+          "p90_ae": 6.66,
+          "rmse": 4.29,
+          "bias": 0.57
+        },
+        "stopped_settled": {
+          "n": 350,
+          "mae": 2.13,
+          "median_ae": 1.39,
+          "p90_ae": 5.2,
+          "rmse": 3.02,
+          "bias": -0.15
+        },
+        "mape_pct_when_running": 3.83,
+        "within_5pct": 0.8156,
+        "within_10pct": 0.9204,
+        "slipping_objects": {
+          "n": 226,
+          "gt_mean_belt_minus_object": 13.35,
+          "est_mean_belt_minus_object": 15.21,
+          "note": "objects that move slower than the belt: object and belt speed are measured independently"
+        }
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 66.98,
+        "proc_ms_p95": 109.53,
+        "proc_fps": 14.9,
+        "loop_ms_mean": 119.86,
+        "loop_ms_p95": 184.9,
+        "loop_fps": 8.3,
+        "stage_ms_mean": {
+          "rectify": 3.69,
+          "detect": 42.56,
+          "belt_flow": 18.13,
+          "tracking": 2.6
+        }
+      }
+    },
+    "full_demo (UNCALIBRATED, px/s)": {
+      "scenario": "full_demo",
+      "seed": 42,
+      "frames_evaluated": 1250,
+      "duration_s": 49.96,
+      "mode": "UNCALIBRATED (px/s)",
+      "counting": {
+        "gt_count": 31,
+        "predicted_count": 29,
+        "tp": 29,
+        "fp": 0,
+        "fn": 2,
+        "duplicates": 0,
+        "precision": 1.0,
+        "recall": 0.9355,
+        "f1": 0.9667,
+        "recall_by_group": {
+          "single": {
+            "gt": 17,
+            "detected": 16,
+            "recall": 0.9412
+          },
+          "touching": {
+            "gt": 8,
+            "detected": 8,
+            "recall": 1.0
+          },
+          "overlap": {
+            "gt": 6,
+            "detected": 5,
+            "recall": 0.8333
+          }
+        },
+        "missed": [
+          {
+            "gt_id": 12,
+            "t": 15.03,
+            "group": ""
+          },
+          {
+            "gt_id": 17,
+            "t": 28.18,
+            "group": "overlap"
+          }
+        ],
+        "false": [],
+        "raw": {
+          "gt_count": 32,
+          "predicted_count": 30,
+          "tp": 30,
+          "fp": 0,
+          "fn": 2,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.9677,
+          "recall_by_group": {
+            "single": {
+              "gt": 18,
+              "detected": 17,
+              "recall": 0.9444
+            },
+            "touching": {
+              "gt": 8,
+              "detected": 8,
+              "recall": 1.0
+            },
+            "overlap": {
+              "gt": 6,
+              "detected": 5,
+              "recall": 0.8333
+            }
+          },
+          "missed": [
+            {
+              "gt_id": 12,
+              "t": 15.03,
+              "group": ""
+            },
+            {
+              "gt_id": 17,
+              "t": 28.18,
+              "group": "overlap"
+            }
+          ],
+          "false": []
+        },
+        "end_guard_s": 0.6,
+        "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+      },
+      "belt_speed": {
+        "unit": "px/s",
+        "note": "uncalibrated run: belt speed is in image px/s and cannot be compared with mm/s ground truth",
+        "status_accuracy": 0.9853,
+        "status_transitions": [
+          {
+            "gt_event": "RUNNING->STOPPED",
+            "t": 17.52,
+            "latency_s": 0.08
+          },
+          {
+            "gt_event": "STOPPED->RUNNING",
+            "t": 21.04,
+            "latency_s": 0.64
+          }
+        ]
+      },
+      "object_speed": {
+        "unit": "px/s",
+        "note": "uncalibrated run: object speeds are in image px/s (not comparable with mm/s ground truth)"
+      },
+      "timing": {
+        "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+        "proc_ms_mean": 51.62,
+        "proc_ms_p95": 77.77,
+        "proc_fps": 19.4,
+        "loop_ms_mean": 102.12,
+        "loop_ms_p95": 147.63,
+        "loop_fps": 9.8,
+        "stage_ms_mean": {
+          "rectify": 2.64,
+          "detect": 37.88,
+          "belt_flow": 7.81,
+          "tracking": 3.28
+        }
+      }
+    }
+  },
+  "seeds": {
+    "normal": [
+      {
+        "scenario": "normal",
+        "seed": 1011,
+        "frames_evaluated": 600,
+        "duration_s": 23.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 12,
+          "predicted_count": 12,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 12,
+              "detected": 12,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 13,
+            "predicted_count": 13,
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 13,
+                "detected": 13,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 575,
+            "mae": 1.07,
+            "median_ae": 0.88,
+            "p90_ae": 2.25,
+            "rmse": 1.34,
+            "bias": -0.47
+          },
+          "steady": {
+            "n": 575,
+            "mae": 1.07,
+            "median_ae": 0.88,
+            "p90_ae": 2.25,
+            "rmse": 1.34,
+            "bias": -0.47
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.71,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2480,
+            "mae": 1.41,
+            "median_ae": 0.86,
+            "p90_ae": 3.01,
+            "rmse": 2.33,
+            "bias": -0.19
+          },
+          "steady": {
+            "n": 2480,
+            "mae": 1.41,
+            "median_ae": 0.86,
+            "p90_ae": 3.01,
+            "rmse": 2.33,
+            "bias": -0.19
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.94,
+          "within_5pct": 0.9786,
+          "within_10pct": 0.9976,
+          "slipping_objects": {
+            "n": 55,
+            "gt_mean_belt_minus_object": 11.54,
+            "est_mean_belt_minus_object": 10.97,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 55.28,
+          "proc_ms_p95": 85.59,
+          "proc_fps": 18.1,
+          "loop_ms_mean": 88.42,
+          "loop_ms_p95": 131.54,
+          "loop_fps": 11.3,
+          "stage_ms_mean": {
+            "rectify": 3.14,
+            "detect": 34.76,
+            "belt_flow": 15.59,
+            "tracking": 1.78
+          }
+        }
+      },
+      {
+        "scenario": "normal",
+        "seed": 1028,
+        "frames_evaluated": 600,
+        "duration_s": 23.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 12,
+          "predicted_count": 12,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 12,
+              "detected": 12,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 12,
+            "predicted_count": 12,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 12,
+                "detected": 12,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 575,
+            "mae": 0.98,
+            "median_ae": 0.8,
+            "p90_ae": 2.07,
+            "rmse": 1.26,
+            "bias": -0.45
+          },
+          "steady": {
+            "n": 575,
+            "mae": 0.98,
+            "median_ae": 0.8,
+            "p90_ae": 2.07,
+            "rmse": 1.26,
+            "bias": -0.45
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.65,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2479,
+            "mae": 1.51,
+            "median_ae": 0.86,
+            "p90_ae": 3.64,
+            "rmse": 2.64,
+            "bias": -0.1
+          },
+          "steady": {
+            "n": 2479,
+            "mae": 1.51,
+            "median_ae": 0.86,
+            "p90_ae": 3.64,
+            "rmse": 2.64,
+            "bias": -0.1
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.01,
+          "within_5pct": 0.9802,
+          "within_10pct": 0.998,
+          "slipping_objects": {
+            "n": 163,
+            "gt_mean_belt_minus_object": 13.13,
+            "est_mean_belt_minus_object": 12.78,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 61.14,
+          "proc_ms_p95": 91.47,
+          "proc_fps": 16.4,
+          "loop_ms_mean": 98.99,
+          "loop_ms_p95": 147.47,
+          "loop_fps": 10.1,
+          "stage_ms_mean": {
+            "rectify": 3.44,
+            "detect": 38.74,
+            "belt_flow": 17.21,
+            "tracking": 1.75
+          }
+        }
+      }
+    ],
+    "variable_speed": [
+      {
+        "scenario": "variable_speed",
+        "seed": 1012,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 14,
+          "predicted_count": 14,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 14,
+              "detected": 14,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 15,
+            "predicted_count": 15,
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 15,
+                "detected": 15,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.92,
+            "median_ae": 1.63,
+            "p90_ae": 4.01,
+            "rmse": 2.4,
+            "bias": -0.83
+          },
+          "steady": {
+            "n": 398,
+            "mae": 1.16,
+            "median_ae": 0.94,
+            "p90_ae": 2.5,
+            "rmse": 1.46,
+            "bias": -0.54
+          },
+          "changing": {
+            "n": 327,
+            "mae": 2.85,
+            "median_ae": 2.83,
+            "p90_ae": 4.76,
+            "rmse": 3.2,
+            "bias": -1.18
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.32,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2526,
+            "mae": 4.18,
+            "median_ae": 2.67,
+            "p90_ae": 9.75,
+            "rmse": 5.93,
+            "bias": -0.7
+          },
+          "steady": {
+            "n": 1385,
+            "mae": 1.43,
+            "median_ae": 0.86,
+            "p90_ae": 3.47,
+            "rmse": 2.32,
+            "bias": -0.23
+          },
+          "changing": {
+            "n": 1141,
+            "mae": 7.51,
+            "median_ae": 7.74,
+            "p90_ae": 11.12,
+            "rmse": 8.45,
+            "bias": -1.27
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 2.85,
+          "within_5pct": 0.787,
+          "within_10pct": 0.9711,
+          "slipping_objects": {
+            "n": 789,
+            "gt_mean_belt_minus_object": 14.34,
+            "est_mean_belt_minus_object": 14.69,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 63.7,
+          "proc_ms_p95": 105.72,
+          "proc_fps": 15.7,
+          "loop_ms_mean": 102.55,
+          "loop_ms_p95": 163.73,
+          "loop_fps": 9.8,
+          "stage_ms_mean": {
+            "rectify": 3.57,
+            "detect": 40.28,
+            "belt_flow": 18.25,
+            "tracking": 1.59
+          }
+        }
+      },
+      {
+        "scenario": "variable_speed",
+        "seed": 1029,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 14,
+          "predicted_count": 14,
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 14,
+              "detected": 14,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 15,
+            "predicted_count": 15,
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 15,
+                "detected": 15,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.97,
+            "median_ae": 1.7,
+            "p90_ae": 3.96,
+            "rmse": 2.46,
+            "bias": -0.78
+          },
+          "steady": {
+            "n": 398,
+            "mae": 1.1,
+            "median_ae": 0.96,
+            "p90_ae": 2.19,
+            "rmse": 1.36,
+            "bias": -0.37
+          },
+          "changing": {
+            "n": 327,
+            "mae": 3.02,
+            "median_ae": 2.97,
+            "p90_ae": 4.69,
+            "rmse": 3.35,
+            "bias": -1.28
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.36,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2572,
+            "mae": 4.25,
+            "median_ae": 3.44,
+            "p90_ae": 9.62,
+            "rmse": 5.72,
+            "bias": -1.02
+          },
+          "steady": {
+            "n": 1397,
+            "mae": 1.72,
+            "median_ae": 0.83,
+            "p90_ae": 4.53,
+            "rmse": 2.93,
+            "bias": -0.18
+          },
+          "changing": {
+            "n": 1175,
+            "mae": 7.26,
+            "median_ae": 7.63,
+            "p90_ae": 10.26,
+            "rmse": 7.83,
+            "bias": -2.02
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 2.94,
+          "within_5pct": 0.7799,
+          "within_10pct": 0.9724,
+          "slipping_objects": {
+            "n": 798,
+            "gt_mean_belt_minus_object": 14.91,
+            "est_mean_belt_minus_object": 13.79,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 68.05,
+          "proc_ms_p95": 108.61,
+          "proc_fps": 14.7,
+          "loop_ms_mean": 109.4,
+          "loop_ms_p95": 165.04,
+          "loop_fps": 9.1,
+          "stage_ms_mean": {
+            "rectify": 3.74,
+            "detect": 42.66,
+            "belt_flow": 20.02,
+            "tracking": 1.63
+          }
+        }
+      }
+    ],
+    "stop_restart": [
+      {
+        "scenario": "stop_restart",
+        "seed": 1013,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 12,
+          "predicted_count": 12,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 12,
+              "detected": 12,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 12,
+            "predicted_count": 12,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 12,
+                "detected": 12,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 2.51,
+            "median_ae": 1.29,
+            "p90_ae": 8.1,
+            "rmse": 3.85,
+            "bias": -0.35
+          },
+          "steady": {
+            "n": 398,
+            "mae": 1.15,
+            "median_ae": 0.99,
+            "p90_ae": 2.33,
+            "rmse": 1.5,
+            "bias": -0.42
+          },
+          "changing": {
+            "n": 167,
+            "mae": 7.08,
+            "median_ae": 7.55,
+            "p90_ae": 10.02,
+            "rmse": 7.55,
+            "bias": -0.45
+          },
+          "stopped": {
+            "n": 164,
+            "mae": 1.17,
+            "median_ae": 0.84,
+            "p90_ae": 2.39,
+            "rmse": 1.62,
+            "bias": 0.05
+          },
+          "stopped_settled": {
+            "n": 138,
+            "mae": 1.05,
+            "median_ae": 0.82,
+            "p90_ae": 2.34,
+            "rmse": 1.36,
+            "bias": -0.16
+          },
+          "mape_pct_when_running": 2.78,
+          "status_accuracy": 0.9531,
+          "status_transitions": [
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 10.0,
+              "latency_s": 0.32
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 14.04,
+              "latency_s": 0.36
+            },
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 23.52,
+              "latency_s": 0.36
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 26.04,
+              "latency_s": 0.32
+            }
+          ]
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 3166,
+            "mae": 5.91,
+            "median_ae": 1.05,
+            "p90_ae": 21.09,
+            "rmse": 10.82,
+            "bias": -0.08
+          },
+          "steady": {
+            "n": 1727,
+            "mae": 1.53,
+            "median_ae": 0.69,
+            "p90_ae": 3.44,
+            "rmse": 3.26,
+            "bias": -0.7
+          },
+          "changing": {
+            "n": 738,
+            "mae": 20.32,
+            "median_ae": 20.07,
+            "p90_ae": 29.44,
+            "rmse": 21.62,
+            "bias": 0.59
+          },
+          "stopped": {
+            "n": 719,
+            "mae": 1.75,
+            "median_ae": 0.78,
+            "p90_ae": 2.9,
+            "rmse": 4.06,
+            "bias": 1.0
+          },
+          "stopped_settled": {
+            "n": 602,
+            "mae": 0.86,
+            "median_ae": 0.69,
+            "p90_ae": 1.76,
+            "rmse": 1.12,
+            "bias": 0.02
+          },
+          "mape_pct_when_running": 7.38,
+          "within_5pct": 0.7328,
+          "within_10pct": 0.7607
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 46.52,
+          "proc_ms_p95": 66.17,
+          "proc_fps": 21.5,
+          "loop_ms_mean": 73.82,
+          "loop_ms_p95": 103.42,
+          "loop_fps": 13.5,
+          "stage_ms_mean": {
+            "rectify": 2.46,
+            "detect": 28.99,
+            "belt_flow": 13.48,
+            "tracking": 1.59
+          }
+        }
+      },
+      {
+        "scenario": "stop_restart",
+        "seed": 1030,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 13,
+          "predicted_count": 13,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 13,
+              "detected": 13,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 13,
+            "predicted_count": 13,
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 13,
+                "detected": 13,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 2.6,
+            "median_ae": 1.24,
+            "p90_ae": 8.53,
+            "rmse": 4.06,
+            "bias": -0.4
+          },
+          "steady": {
+            "n": 398,
+            "mae": 1.16,
+            "median_ae": 1.0,
+            "p90_ae": 2.24,
+            "rmse": 1.54,
+            "bias": -0.58
+          },
+          "changing": {
+            "n": 167,
+            "mae": 7.54,
+            "median_ae": 8.09,
+            "p90_ae": 10.75,
+            "rmse": 8.03,
+            "bias": -0.44
+          },
+          "stopped": {
+            "n": 164,
+            "mae": 1.06,
+            "median_ae": 0.82,
+            "p90_ae": 2.17,
+            "rmse": 1.4,
+            "bias": 0.15
+          },
+          "stopped_settled": {
+            "n": 138,
+            "mae": 0.96,
+            "median_ae": 0.74,
+            "p90_ae": 1.93,
+            "rmse": 1.22,
+            "bias": -0.04
+          },
+          "mape_pct_when_running": 2.97,
+          "status_accuracy": 0.9531,
+          "status_transitions": [
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 10.0,
+              "latency_s": 0.32
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 14.04,
+              "latency_s": 0.36
+            },
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 23.52,
+              "latency_s": 0.36
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 26.04,
+              "latency_s": 0.32
+            }
+          ]
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 3206,
+            "mae": 6.0,
+            "median_ae": 0.97,
+            "p90_ae": 23.24,
+            "rmse": 11.21,
+            "bias": 0.22
+          },
+          "steady": {
+            "n": 1817,
+            "mae": 1.47,
+            "median_ae": 0.72,
+            "p90_ae": 2.94,
+            "rmse": 3.12,
+            "bias": -0.68
+          },
+          "changing": {
+            "n": 726,
+            "mae": 21.5,
+            "median_ae": 20.91,
+            "p90_ae": 29.91,
+            "rmse": 22.81,
+            "bias": 2.09
+          },
+          "stopped": {
+            "n": 681,
+            "mae": 1.73,
+            "median_ae": 0.6,
+            "p90_ae": 2.69,
+            "rmse": 4.33,
+            "bias": 0.92
+          },
+          "stopped_settled": {
+            "n": 564,
+            "mae": 0.71,
+            "median_ae": 0.52,
+            "p90_ae": 1.58,
+            "rmse": 0.95,
+            "bias": -0.21
+          },
+          "mape_pct_when_running": 7.31,
+          "within_5pct": 0.7435,
+          "within_10pct": 0.7696,
+          "slipping_objects": {
+            "n": 220,
+            "gt_mean_belt_minus_object": 9.97,
+            "est_mean_belt_minus_object": 10.55,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 29.36,
+          "proc_ms_p95": 36.98,
+          "proc_fps": 34.1,
+          "loop_ms_mean": 46.85,
+          "loop_ms_p95": 59.3,
+          "loop_fps": 21.3,
+          "stage_ms_mean": {
+            "rectify": 1.51,
+            "detect": 17.26,
+            "belt_flow": 9.25,
+            "tracking": 1.33
+          }
+        }
+      }
+    ],
+    "close_spacing": [
+      {
+        "scenario": "close_spacing",
+        "seed": 1014,
+        "frames_evaluated": 600,
+        "duration_s": 23.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 28,
+          "predicted_count": 28,
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 28,
+              "detected": 28,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 29,
+            "predicted_count": 29,
+            "tp": 29,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 29,
+                "detected": 29,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 575,
+            "mae": 1.09,
+            "median_ae": 0.98,
+            "p90_ae": 2.14,
+            "rmse": 1.34,
+            "bias": -0.4
+          },
+          "steady": {
+            "n": 575,
+            "mae": 1.09,
+            "median_ae": 0.98,
+            "p90_ae": 2.14,
+            "rmse": 1.34,
+            "bias": -0.4
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.64,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 5086,
+            "mae": 1.93,
+            "median_ae": 0.96,
+            "p90_ae": 4.53,
+            "rmse": 3.69,
+            "bias": -0.11
+          },
+          "steady": {
+            "n": 5086,
+            "mae": 1.93,
+            "median_ae": 0.96,
+            "p90_ae": 4.53,
+            "rmse": 3.69,
+            "bias": -0.11
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.14,
+          "within_5pct": 0.9658,
+          "within_10pct": 0.9913
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 32.18,
+          "proc_ms_p95": 41.54,
+          "proc_fps": 31.1,
+          "loop_ms_mean": 51.25,
+          "loop_ms_p95": 65.4,
+          "loop_fps": 19.5,
+          "stage_ms_mean": {
+            "rectify": 1.47,
+            "detect": 19.47,
+            "belt_flow": 8.82,
+            "tracking": 2.42
+          }
+        }
+      },
+      {
+        "scenario": "close_spacing",
+        "seed": 1031,
+        "frames_evaluated": 600,
+        "duration_s": 23.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 28,
+          "predicted_count": 28,
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 28,
+              "detected": 28,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 29,
+            "predicted_count": 29,
+            "tp": 29,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 29,
+                "detected": 29,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 575,
+            "mae": 1.07,
+            "median_ae": 0.94,
+            "p90_ae": 2.21,
+            "rmse": 1.35,
+            "bias": -0.48
+          },
+          "steady": {
+            "n": 575,
+            "mae": 1.07,
+            "median_ae": 0.94,
+            "p90_ae": 2.21,
+            "rmse": 1.35,
+            "bias": -0.48
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.63,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 5165,
+            "mae": 1.49,
+            "median_ae": 0.85,
+            "p90_ae": 3.36,
+            "rmse": 2.78,
+            "bias": -0.15
+          },
+          "steady": {
+            "n": 5165,
+            "mae": 1.49,
+            "median_ae": 0.85,
+            "p90_ae": 3.36,
+            "rmse": 2.78,
+            "bias": -0.15
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.88,
+          "within_5pct": 0.9835,
+          "within_10pct": 0.9965
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 33.77,
+          "proc_ms_p95": 43.2,
+          "proc_fps": 29.6,
+          "loop_ms_mean": 54.75,
+          "loop_ms_p95": 69.81,
+          "loop_fps": 18.3,
+          "stage_ms_mean": {
+            "rectify": 1.51,
+            "detect": 20.78,
+            "belt_flow": 8.94,
+            "tracking": 2.54
+          }
+        }
+      }
+    ],
+    "touching_overlap": [
+      {
+        "scenario": "touching_overlap",
+        "seed": 1015,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 23,
+          "predicted_count": 23,
+          "tp": 23,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "touching": {
+              "gt": 10,
+              "detected": 10,
+              "recall": 1.0
+            },
+            "single": {
+              "gt": 9,
+              "detected": 9,
+              "recall": 1.0
+            },
+            "overlap": {
+              "gt": 4,
+              "detected": 4,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 23,
+            "predicted_count": 23,
+            "tp": 23,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "touching": {
+                "gt": 10,
+                "detected": 10,
+                "recall": 1.0
+              },
+              "single": {
+                "gt": 9,
+                "detected": 9,
+                "recall": 1.0
+              },
+              "overlap": {
+                "gt": 4,
+                "detected": 4,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.02,
+            "median_ae": 0.85,
+            "p90_ae": 2.02,
+            "rmse": 1.29,
+            "bias": -0.36
+          },
+          "steady": {
+            "n": 725,
+            "mae": 1.02,
+            "median_ae": 0.85,
+            "p90_ae": 2.02,
+            "rmse": 1.29,
+            "bias": -0.36
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.68,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 4644,
+            "mae": 1.42,
+            "median_ae": 0.84,
+            "p90_ae": 2.65,
+            "rmse": 2.94,
+            "bias": -0.15
+          },
+          "steady": {
+            "n": 4644,
+            "mae": 1.42,
+            "median_ae": 0.84,
+            "p90_ae": 2.65,
+            "rmse": 2.94,
+            "bias": -0.15
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.94,
+          "within_5pct": 0.9798,
+          "within_10pct": 0.9931
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 31.57,
+          "proc_ms_p95": 39.9,
+          "proc_fps": 31.7,
+          "loop_ms_mean": 49.77,
+          "loop_ms_p95": 61.63,
+          "loop_fps": 20.1,
+          "stage_ms_mean": {
+            "rectify": 1.44,
+            "detect": 19.36,
+            "belt_flow": 9.16,
+            "tracking": 1.63
+          }
+        }
+      },
+      {
+        "scenario": "touching_overlap",
+        "seed": 1032,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 21,
+          "predicted_count": 21,
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 7,
+              "detected": 7,
+              "recall": 1.0
+            },
+            "overlap": {
+              "gt": 6,
+              "detected": 6,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 8,
+              "detected": 8,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 21,
+            "predicted_count": 21,
+            "tp": 21,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 7,
+                "detected": 7,
+                "recall": 1.0
+              },
+              "overlap": {
+                "gt": 6,
+                "detected": 6,
+                "recall": 1.0
+              },
+              "touching": {
+                "gt": 8,
+                "detected": 8,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.11,
+            "median_ae": 0.93,
+            "p90_ae": 2.3,
+            "rmse": 1.38,
+            "bias": -0.5
+          },
+          "steady": {
+            "n": 725,
+            "mae": 1.11,
+            "median_ae": 0.93,
+            "p90_ae": 2.3,
+            "rmse": 1.38,
+            "bias": -0.5
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.74,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 4347,
+            "mae": 1.83,
+            "median_ae": 0.98,
+            "p90_ae": 3.67,
+            "rmse": 4.16,
+            "bias": -0.24
+          },
+          "steady": {
+            "n": 4347,
+            "mae": 1.83,
+            "median_ae": 0.98,
+            "p90_ae": 3.67,
+            "rmse": 4.16,
+            "bias": -0.24
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.22,
+          "within_5pct": 0.9669,
+          "within_10pct": 0.988
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 30.41,
+          "proc_ms_p95": 37.11,
+          "proc_fps": 32.9,
+          "loop_ms_mean": 48.36,
+          "loop_ms_p95": 59.82,
+          "loop_fps": 20.7,
+          "stage_ms_mean": {
+            "rectify": 1.41,
+            "detect": 18.34,
+            "belt_flow": 9.13,
+            "tracking": 1.54
+          }
+        }
+      }
+    ],
+    "colors_sizes": [
+      {
+        "scenario": "colors_sizes",
+        "seed": 1016,
+        "frames_evaluated": 650,
+        "duration_s": 25.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 13,
+          "predicted_count": 13,
+          "tp": 13,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 13,
+              "detected": 13,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 13,
+            "predicted_count": 13,
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 13,
+                "detected": 13,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 25.36s (video end 25.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 625,
+            "mae": 1.04,
+            "median_ae": 0.87,
+            "p90_ae": 2.2,
+            "rmse": 1.31,
+            "bias": -0.41
+          },
+          "steady": {
+            "n": 625,
+            "mae": 1.04,
+            "median_ae": 0.87,
+            "p90_ae": 2.2,
+            "rmse": 1.31,
+            "bias": -0.41
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.69,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2735,
+            "mae": 1.31,
+            "median_ae": 0.76,
+            "p90_ae": 2.69,
+            "rmse": 2.41,
+            "bias": -0.09
+          },
+          "steady": {
+            "n": 2735,
+            "mae": 1.31,
+            "median_ae": 0.76,
+            "p90_ae": 2.69,
+            "rmse": 2.41,
+            "bias": -0.09
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.88,
+          "within_5pct": 0.9803,
+          "within_10pct": 0.9974,
+          "slipping_objects": {
+            "n": 216,
+            "gt_mean_belt_minus_object": 14.36,
+            "est_mean_belt_minus_object": 14.21,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 27.89,
+          "proc_ms_p95": 33.46,
+          "proc_fps": 35.9,
+          "loop_ms_mean": 44.73,
+          "loop_ms_p95": 54.0,
+          "loop_fps": 22.4,
+          "stage_ms_mean": {
+            "rectify": 1.45,
+            "detect": 16.07,
+            "belt_flow": 9.12,
+            "tracking": 1.25
+          }
+        }
+      },
+      {
+        "scenario": "colors_sizes",
+        "seed": 1033,
+        "frames_evaluated": 650,
+        "duration_s": 25.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 12,
+          "predicted_count": 11,
+          "tp": 11,
+          "fp": 0,
+          "fn": 1,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "recall_by_group": {
+            "single": {
+              "gt": 12,
+              "detected": 11,
+              "recall": 0.9167
+            }
+          },
+          "missed": [
+            {
+              "gt_id": 5,
+              "t": 11.17,
+              "group": ""
+            }
+          ],
+          "false": [],
+          "raw": {
+            "gt_count": 12,
+            "predicted_count": 11,
+            "tp": 11,
+            "fp": 0,
+            "fn": 1,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565,
+            "recall_by_group": {
+              "single": {
+                "gt": 12,
+                "detected": 11,
+                "recall": 0.9167
+              }
+            },
+            "missed": [
+              {
+                "gt_id": 5,
+                "t": 11.17,
+                "group": ""
+              }
+            ],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 25.36s (video end 25.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 625,
+            "mae": 1.18,
+            "median_ae": 0.97,
+            "p90_ae": 2.45,
+            "rmse": 1.47,
+            "bias": -0.49
+          },
+          "steady": {
+            "n": 625,
+            "mae": 1.18,
+            "median_ae": 0.97,
+            "p90_ae": 2.45,
+            "rmse": 1.47,
+            "bias": -0.49
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 0.78,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 2176,
+            "mae": 1.66,
+            "median_ae": 0.85,
+            "p90_ae": 3.8,
+            "rmse": 3.08,
+            "bias": -0.22
+          },
+          "steady": {
+            "n": 2176,
+            "mae": 1.66,
+            "median_ae": 0.85,
+            "p90_ae": 3.8,
+            "rmse": 3.08,
+            "bias": -0.22
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.12,
+          "within_5pct": 0.9642,
+          "within_10pct": 0.9954,
+          "slipping_objects": {
+            "n": 370,
+            "gt_mean_belt_minus_object": 10.49,
+            "est_mean_belt_minus_object": 10.48,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 28.43,
+          "proc_ms_p95": 34.43,
+          "proc_fps": 35.2,
+          "loop_ms_mean": 46.51,
+          "loop_ms_p95": 57.95,
+          "loop_fps": 21.5,
+          "stage_ms_mean": {
+            "rectify": 1.5,
+            "detect": 16.68,
+            "belt_flow": 9.17,
+            "tracking": 1.08
+          }
+        }
+      }
+    ],
+    "lighting": [
+      {
+        "scenario": "lighting",
+        "seed": 1017,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 17,
+          "predicted_count": 17,
+          "tp": 17,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 15,
+              "detected": 15,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 2,
+              "detected": 2,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 17,
+            "predicted_count": 17,
+            "tp": 17,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 15,
+                "detected": 15,
+                "recall": 1.0
+              },
+              "touching": {
+                "gt": 2,
+                "detected": 2,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.51,
+            "median_ae": 1.1,
+            "p90_ae": 3.2,
+            "rmse": 2.1,
+            "bias": -0.74
+          },
+          "steady": {
+            "n": 725,
+            "mae": 1.51,
+            "median_ae": 1.1,
+            "p90_ae": 3.2,
+            "rmse": 2.1,
+            "bias": -0.74
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.01,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 3593,
+            "mae": 1.98,
+            "median_ae": 1.15,
+            "p90_ae": 4.67,
+            "rmse": 3.24,
+            "bias": -0.33
+          },
+          "steady": {
+            "n": 3593,
+            "mae": 1.98,
+            "median_ae": 1.15,
+            "p90_ae": 4.67,
+            "rmse": 3.24,
+            "bias": -0.33
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.33,
+          "within_5pct": 0.9588,
+          "within_10pct": 0.9961,
+          "slipping_objects": {
+            "n": 119,
+            "gt_mean_belt_minus_object": 12.23,
+            "est_mean_belt_minus_object": 12.43,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 33.22,
+          "proc_ms_p95": 45.68,
+          "proc_fps": 30.1,
+          "loop_ms_mean": 54.06,
+          "loop_ms_p95": 71.74,
+          "loop_fps": 18.5,
+          "stage_ms_mean": {
+            "rectify": 1.84,
+            "detect": 21.25,
+            "belt_flow": 8.86,
+            "tracking": 1.28
+          }
+        }
+      },
+      {
+        "scenario": "lighting",
+        "seed": 1034,
+        "frames_evaluated": 750,
+        "duration_s": 29.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 16,
+          "predicted_count": 16,
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "duplicates": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "recall_by_group": {
+            "single": {
+              "gt": 14,
+              "detected": 14,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 2,
+              "detected": 2,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [],
+          "raw": {
+            "gt_count": 17,
+            "predicted_count": 17,
+            "tp": 17,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "recall_by_group": {
+              "single": {
+                "gt": 15,
+                "detected": 15,
+                "recall": 1.0
+              },
+              "touching": {
+                "gt": 2,
+                "detected": 2,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": []
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 29.36s (video end 29.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 725,
+            "mae": 1.54,
+            "median_ae": 1.1,
+            "p90_ae": 3.12,
+            "rmse": 2.37,
+            "bias": -0.7
+          },
+          "steady": {
+            "n": 725,
+            "mae": 1.54,
+            "median_ae": 1.1,
+            "p90_ae": 3.12,
+            "rmse": 2.37,
+            "bias": -0.7
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.03,
+          "status_accuracy": 1.0,
+          "status_transitions": []
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 3375,
+            "mae": 1.8,
+            "median_ae": 0.99,
+            "p90_ae": 3.79,
+            "rmse": 3.22,
+            "bias": -0.3
+          },
+          "steady": {
+            "n": 3375,
+            "mae": 1.8,
+            "median_ae": 0.99,
+            "p90_ae": 3.79,
+            "rmse": 3.22,
+            "bias": -0.3
+          },
+          "changing": {
+            "n": 0
+          },
+          "stopped": {
+            "n": 0
+          },
+          "stopped_settled": {
+            "n": 0
+          },
+          "mape_pct_when_running": 1.2,
+          "within_5pct": 0.963,
+          "within_10pct": 0.9923
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 35.57,
+          "proc_ms_p95": 52.91,
+          "proc_fps": 28.1,
+          "loop_ms_mean": 57.31,
+          "loop_ms_p95": 84.22,
+          "loop_fps": 17.4,
+          "stage_ms_mean": {
+            "rectify": 1.83,
+            "detect": 22.69,
+            "belt_flow": 9.8,
+            "tracking": 1.26
+          }
+        }
+      }
+    ],
+    "full_demo": [
+      {
+        "scenario": "full_demo",
+        "seed": 1042,
+        "frames_evaluated": 1250,
+        "duration_s": 49.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 34,
+          "predicted_count": 34,
+          "tp": 33,
+          "fp": 1,
+          "fn": 1,
+          "duplicates": 1,
+          "precision": 0.9706,
+          "recall": 0.9706,
+          "f1": 0.9706,
+          "recall_by_group": {
+            "touching": {
+              "gt": 14,
+              "detected": 14,
+              "recall": 1.0
+            },
+            "single": {
+              "gt": 16,
+              "detected": 15,
+              "recall": 0.9375
+            },
+            "overlap": {
+              "gt": 4,
+              "detected": 4,
+              "recall": 1.0
+            }
+          },
+          "missed": [
+            {
+              "gt_id": 10,
+              "t": 14.58,
+              "group": ""
+            }
+          ],
+          "false": [
+            {
+              "track": "18",
+              "t": 24.08
+            }
+          ],
+          "raw": {
+            "gt_count": 35,
+            "predicted_count": 35,
+            "tp": 34,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 1,
+            "precision": 0.9714,
+            "recall": 0.9714,
+            "f1": 0.9714,
+            "recall_by_group": {
+              "touching": {
+                "gt": 14,
+                "detected": 14,
+                "recall": 1.0
+              },
+              "single": {
+                "gt": 16,
+                "detected": 15,
+                "recall": 0.9375
+              },
+              "overlap": {
+                "gt": 5,
+                "detected": 5,
+                "recall": 1.0
+              }
+            },
+            "missed": [
+              {
+                "gt_id": 10,
+                "t": 14.58,
+                "group": ""
+              }
+            ],
+            "false": [
+              {
+                "track": "18",
+                "t": 24.08
+              }
+            ]
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 1225,
+            "mae": 2.32,
+            "median_ae": 1.66,
+            "p90_ae": 5.15,
+            "rmse": 3.23,
+            "bias": -0.91
+          },
+          "steady": {
+            "n": 796,
+            "mae": 1.53,
+            "median_ae": 1.19,
+            "p90_ae": 3.16,
+            "rmse": 1.99,
+            "bias": -0.79
+          },
+          "changing": {
+            "n": 343,
+            "mae": 4.03,
+            "median_ae": 3.35,
+            "p90_ae": 8.07,
+            "rmse": 5.03,
+            "bias": -1.54
+          },
+          "stopped": {
+            "n": 88,
+            "mae": 2.85,
+            "median_ae": 2.41,
+            "p90_ae": 5.51,
+            "rmse": 3.52,
+            "bias": 0.61
+          },
+          "stopped_settled": {
+            "n": 75,
+            "mae": 2.71,
+            "median_ae": 2.27,
+            "p90_ae": 5.36,
+            "rmse": 3.34,
+            "bias": 0.51
+          },
+          "mape_pct_when_running": 1.83,
+          "status_accuracy": 0.9853,
+          "status_transitions": [
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 17.52,
+              "latency_s": 0.32
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 21.04,
+              "latency_s": 0.4
+            }
+          ]
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 7171,
+            "mae": 5.62,
+            "median_ae": 2.55,
+            "p90_ae": 12.61,
+            "rmse": 17.37,
+            "bias": -1.73
+          },
+          "steady": {
+            "n": 4603,
+            "mae": 2.95,
+            "median_ae": 1.42,
+            "p90_ae": 5.95,
+            "rmse": 7.82,
+            "bias": -0.85
+          },
+          "changing": {
+            "n": 2093,
+            "mae": 10.82,
+            "median_ae": 8.33,
+            "p90_ae": 19.26,
+            "rmse": 19.36,
+            "bias": -3.21
+          },
+          "stopped": {
+            "n": 486,
+            "mae": 9.41,
+            "median_ae": 2.65,
+            "p90_ae": 11.05,
+            "rmse": 50.8,
+            "bias": -4.25
+          },
+          "stopped_settled": {
+            "n": 420,
+            "mae": 9.58,
+            "median_ae": 2.29,
+            "p90_ae": 8.49,
+            "rmse": 54.5,
+            "bias": -5.89
+          },
+          "mape_pct_when_running": 4.0,
+          "within_5pct": 0.7858,
+          "within_10pct": 0.9233,
+          "slipping_objects": {
+            "n": 154,
+            "gt_mean_belt_minus_object": 21.42,
+            "est_mean_belt_minus_object": 21.31,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 49.7,
+          "proc_ms_p95": 81.27,
+          "proc_fps": 20.1,
+          "loop_ms_mean": 78.71,
+          "loop_ms_p95": 129.49,
+          "loop_fps": 12.7,
+          "stage_ms_mean": {
+            "rectify": 2.46,
+            "detect": 32.11,
+            "belt_flow": 13.15,
+            "tracking": 1.99
+          }
+        }
+      },
+      {
+        "scenario": "full_demo",
+        "seed": 1059,
+        "frames_evaluated": 1250,
+        "duration_s": 49.96,
+        "mode": "calibrated (mm/s)",
+        "counting": {
+          "gt_count": 34,
+          "predicted_count": 35,
+          "tp": 34,
+          "fp": 1,
+          "fn": 0,
+          "duplicates": 1,
+          "precision": 0.9714,
+          "recall": 1.0,
+          "f1": 0.9855,
+          "recall_by_group": {
+            "overlap": {
+              "gt": 12,
+              "detected": 12,
+              "recall": 1.0
+            },
+            "single": {
+              "gt": 14,
+              "detected": 14,
+              "recall": 1.0
+            },
+            "touching": {
+              "gt": 8,
+              "detected": 8,
+              "recall": 1.0
+            }
+          },
+          "missed": [],
+          "false": [
+            {
+              "track": "8",
+              "t": 7.48
+            }
+          ],
+          "raw": {
+            "gt_count": 34,
+            "predicted_count": 35,
+            "tp": 34,
+            "fp": 1,
+            "fn": 0,
+            "duplicates": 1,
+            "precision": 0.9714,
+            "recall": 1.0,
+            "f1": 0.9855,
+            "recall_by_group": {
+              "overlap": {
+                "gt": 12,
+                "detected": 12,
+                "recall": 1.0
+              },
+              "single": {
+                "gt": 14,
+                "detected": 14,
+                "recall": 1.0
+              },
+              "touching": {
+                "gt": 8,
+                "detected": 8,
+                "recall": 1.0
+              }
+            },
+            "missed": [],
+            "false": [
+              {
+                "track": "8",
+                "t": 7.48
+              }
+            ]
+          },
+          "end_guard_s": 0.6,
+          "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+        },
+        "belt_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 1225,
+            "mae": 2.39,
+            "median_ae": 1.7,
+            "p90_ae": 5.19,
+            "rmse": 3.4,
+            "bias": -1.0
+          },
+          "steady": {
+            "n": 796,
+            "mae": 1.56,
+            "median_ae": 1.28,
+            "p90_ae": 3.13,
+            "rmse": 2.03,
+            "bias": -0.61
+          },
+          "changing": {
+            "n": 343,
+            "mae": 4.03,
+            "median_ae": 3.64,
+            "p90_ae": 8.05,
+            "rmse": 5.21,
+            "bias": -2.05
+          },
+          "stopped": {
+            "n": 88,
+            "mae": 3.61,
+            "median_ae": 3.26,
+            "p90_ae": 6.36,
+            "rmse": 4.37,
+            "bias": -0.28
+          },
+          "stopped_settled": {
+            "n": 75,
+            "mae": 3.65,
+            "median_ae": 3.27,
+            "p90_ae": 6.28,
+            "rmse": 4.36,
+            "bias": -0.56
+          },
+          "mape_pct_when_running": 1.81,
+          "status_accuracy": 0.9837,
+          "status_transitions": [
+            {
+              "gt_event": "RUNNING->STOPPED",
+              "t": 17.52,
+              "latency_s": 0.32
+            },
+            {
+              "gt_event": "STOPPED->RUNNING",
+              "t": 21.04,
+              "latency_s": 0.48
+            }
+          ]
+        },
+        "object_speed": {
+          "unit": "mm/s",
+          "all": {
+            "n": 7126,
+            "mae": 4.9,
+            "median_ae": 2.3,
+            "p90_ae": 11.99,
+            "rmse": 11.14,
+            "bias": -0.91
+          },
+          "steady": {
+            "n": 4700,
+            "mae": 3.03,
+            "median_ae": 1.45,
+            "p90_ae": 6.19,
+            "rmse": 11.36,
+            "bias": -0.25
+          },
+          "changing": {
+            "n": 2002,
+            "mae": 9.82,
+            "median_ae": 8.49,
+            "p90_ae": 18.6,
+            "rmse": 11.66,
+            "bias": -2.8
+          },
+          "stopped": {
+            "n": 434,
+            "mae": 2.47,
+            "median_ae": 1.65,
+            "p90_ae": 5.33,
+            "rmse": 3.71,
+            "bias": 0.83
+          },
+          "stopped_settled": {
+            "n": 369,
+            "mae": 2.08,
+            "median_ae": 1.45,
+            "p90_ae": 4.49,
+            "rmse": 2.86,
+            "bias": 0.31
+          },
+          "mape_pct_when_running": 3.87,
+          "within_5pct": 0.7763,
+          "within_10pct": 0.9217,
+          "slipping_objects": {
+            "n": 409,
+            "gt_mean_belt_minus_object": 17.48,
+            "est_mean_belt_minus_object": 14.64,
+            "note": "objects that move slower than the belt: object and belt speed are measured independently"
+          }
+        },
+        "timing": {
+          "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+          "proc_ms_mean": 45.64,
+          "proc_ms_p95": 62.16,
+          "proc_fps": 21.9,
+          "loop_ms_mean": 72.97,
+          "loop_ms_p95": 96.15,
+          "loop_fps": 13.7,
+          "stage_ms_mean": {
+            "rectify": 2.3,
+            "detect": 29.18,
+            "belt_flow": 12.18,
+            "tracking": 1.97
+          }
+        }
+      }
+    ]
+  }
+}

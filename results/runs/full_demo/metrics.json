@@ -1,0 +1,205 @@
+{
+  "scenario": "full_demo",
+  "seed": 42,
+  "frames_evaluated": 1250,
+  "duration_s": 49.96,
+  "mode": "calibrated (mm/s)",
+  "counting": {
+    "gt_count": 31,
+    "predicted_count": 30,
+    "tp": 30,
+    "fp": 0,
+    "fn": 1,
+    "duplicates": 0,
+    "precision": 1.0,
+    "recall": 0.9677,
+    "f1": 0.9836,
+    "recall_by_group": {
+      "single": {
+        "gt": 17,
+        "detected": 17,
+        "recall": 1.0
+      },
+      "touching": {
+        "gt": 8,
+        "detected": 8,
+        "recall": 1.0
+      },
+      "overlap": {
+        "gt": 6,
+        "detected": 5,
+        "recall": 0.8333
+      }
+    },
+    "missed": [
+      {
+        "gt_id": 17,
+        "t": 28.18,
+        "group": "overlap"
+      }
+    ],
+    "false": [],
+    "raw": {
+      "gt_count": 32,
+      "predicted_count": 31,
+      "tp": 31,
+      "fp": 0,
+      "fn": 1,
+      "duplicates": 0,
+      "precision": 1.0,
+      "recall": 0.9688,
+      "f1": 0.9841,
+      "recall_by_group": {
+        "single": {
+          "gt": 18,
+          "detected": 18,
+          "recall": 1.0
+        },
+        "touching": {
+          "gt": 8,
+          "detected": 8,
+          "recall": 1.0
+        },
+        "overlap": {
+          "gt": 6,
+          "detected": 5,
+          "recall": 0.8333
+        }
+      },
+      "missed": [
+        {
+          "gt_id": 17,
+          "t": 28.18,
+          "group": "overlap"
+        }
+      ],
+      "false": []
+    },
+    "end_guard_s": 0.6,
+    "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+  },
+  "belt_speed": {
+    "unit": "mm/s",
+    "all": {
+      "n": 1225,
+      "mae": 2.43,
+      "median_ae": 1.64,
+      "p90_ae": 4.9,
+      "rmse": 3.78,
+      "bias": -1.17
+    },
+    "steady": {
+      "n": 796,
+      "mae": 1.58,
+      "median_ae": 1.24,
+      "p90_ae": 3.26,
+      "rmse": 2.11,
+      "bias": -0.76
+    },
+    "changing": {
+      "n": 343,
+      "mae": 4.38,
+      "median_ae": 2.97,
+      "p90_ae": 9.28,
+      "rmse": 6.2,
+      "bias": -2.34
+    },
+    "stopped": {
+      "n": 88,
+      "mae": 2.6,
+      "median_ae": 2.25,
+      "p90_ae": 5.81,
+      "rmse": 3.29,
+      "bias": -0.27
+    },
+    "stopped_settled": {
+      "n": 75,
+      "mae": 2.38,
+      "median_ae": 2.1,
+      "p90_ae": 5.41,
+      "rmse": 2.99,
+      "bias": -0.68
+    },
+    "mape_pct_when_running": 2.01,
+    "status_accuracy": 0.9845,
+    "status_transitions": [
+      {
+        "gt_event": "RUNNING->STOPPED",
+        "t": 17.52,
+        "latency_s": 0.4
+      },
+      {
+        "gt_event": "STOPPED->RUNNING",
+        "t": 21.04,
+        "latency_s": 0.36
+      }
+    ]
+  },
+  "object_speed": {
+    "unit": "mm/s",
+    "all": {
+      "n": 6195,
+      "mae": 4.61,
+      "median_ae": 2.23,
+      "p90_ae": 11.94,
+      "rmse": 7.49,
+      "bias": -0.65
+    },
+    "steady": {
+      "n": 4019,
+      "mae": 2.39,
+      "median_ae": 1.39,
+      "p90_ae": 5.3,
+      "rmse": 4.42,
+      "bias": -0.3
+    },
+    "changing": {
+      "n": 1773,
+      "mae": 10.1,
+      "median_ae": 8.22,
+      "p90_ae": 19.83,
+      "rmse": 12.17,
+      "bias": -1.7
+    },
+    "stopped": {
+      "n": 411,
+      "mae": 2.73,
+      "median_ae": 1.51,
+      "p90_ae": 6.66,
+      "rmse": 4.29,
+      "bias": 0.57
+    },
+    "stopped_settled": {
+      "n": 350,
+      "mae": 2.13,
+      "median_ae": 1.39,
+      "p90_ae": 5.2,
+      "rmse": 3.02,
+      "bias": -0.15
+    },
+    "mape_pct_when_running": 3.83,
+    "within_5pct": 0.8156,
+    "within_10pct": 0.9204,
+    "slipping_objects": {
+      "n": 226,
+      "gt_mean_belt_minus_object": 13.35,
+      "est_mean_belt_minus_object": 15.21,
+      "note": "objects that move slower than the belt: object and belt speed are measured independently"
+    }
+  },
+  "timing": {
+    "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+    "proc_ms_mean": 66.98,
+    "proc_ms_p95": 109.53,
+    "proc_fps": 14.9,
+    "loop_ms_mean": 119.86,
+    "loop_ms_p95": 184.9,
+    "loop_fps": 8.3,
+    "stage_ms_mean": {
+      "rectify": 3.69,
+      "detect": 42.56,
+      "belt_flow": 18.13,
+      "tracking": 2.6
+    }
+  }
+}

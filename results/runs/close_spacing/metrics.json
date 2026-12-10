@@ -1,0 +1,126 @@
+{
+  "scenario": "close_spacing",
+  "seed": 14,
+  "frames_evaluated": 600,
+  "duration_s": 23.96,
+  "mode": "calibrated (mm/s)",
+  "counting": {
+    "gt_count": 27,
+    "predicted_count": 27,
+    "tp": 27,
+    "fp": 0,
+    "fn": 0,
+    "duplicates": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_by_group": {
+      "single": {
+        "gt": 27,
+        "detected": 27,
+        "recall": 1.0
+      }
+    },
+    "missed": [],
+    "false": [],
+    "raw": {
+      "gt_count": 28,
+      "predicted_count": 28,
+      "tp": 28,
+      "fp": 0,
+      "fn": 0,
+      "duplicates": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "recall_by_group": {
+        "single": {
+          "gt": 28,
+          "detected": 28,
+          "recall": 1.0
+        }
+      },
+      "missed": [],
+      "false": []
+    },
+    "end_guard_s": 0.6,
+    "boundary_rule": "adjusted = events with t <= 23.36s (video end 23.96s minus 0.6s) for both GT and prediction; raw = all events"
+  },
+  "belt_speed": {
+    "unit": "mm/s",
+    "all": {
+      "n": 575,
+      "mae": 1.11,
+      "median_ae": 0.96,
+      "p90_ae": 2.24,
+      "rmse": 1.37,
+      "bias": -0.54
+    },
+    "steady": {
+      "n": 575,
+      "mae": 1.11,
+      "median_ae": 0.96,
+      "p90_ae": 2.24,
+      "rmse": 1.37,
+      "bias": -0.54
+    },
+    "changing": {
+      "n": 0
+    },
+    "stopped": {
+      "n": 0
+    },
+    "stopped_settled": {
+      "n": 0
+    },
+    "mape_pct_when_running": 0.65,
+    "status_accuracy": 1.0,
+    "status_transitions": []
+  },
+  "object_speed": {
+    "unit": "mm/s",
+    "all": {
+      "n": 4923,
+      "mae": 1.29,
+      "median_ae": 0.78,
+      "p90_ae": 2.83,
+      "rmse": 2.24,
+      "bias": -0.07
+    },
+    "steady": {
+      "n": 4923,
+      "mae": 1.29,
+      "median_ae": 0.78,
+      "p90_ae": 2.83,
+      "rmse": 2.24,
+      "bias": -0.07
+    },
+    "changing": {
+      "n": 0
+    },
+    "stopped": {
+      "n": 0
+    },
+    "stopped_settled": {
+      "n": 0
+    },
+    "mape_pct_when_running": 0.76,
+    "within_5pct": 0.9876,
+    "within_10pct": 0.9984
+  },
+  "timing": {
+    "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+    "proc_ms_mean": 52.13,
+    "proc_ms_p95": 74.3,
+    "proc_fps": 19.2,
+    "loop_ms_mean": 95.87,
+    "loop_ms_p95": 125.12,
+    "loop_fps": 10.4,
+    "stage_ms_mean": {
+      "rectify": 2.73,
+      "detect": 34.16,
+      "belt_flow": 12.41,
+      "tracking": 2.83
+    }
+  }
+}

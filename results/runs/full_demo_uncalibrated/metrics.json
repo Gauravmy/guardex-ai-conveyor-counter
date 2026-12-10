@@ -1,0 +1,127 @@
+{
+  "scenario": "full_demo",
+  "seed": 42,
+  "frames_evaluated": 1250,
+  "duration_s": 49.96,
+  "mode": "UNCALIBRATED (px/s)",
+  "counting": {
+    "gt_count": 31,
+    "predicted_count": 29,
+    "tp": 29,
+    "fp": 0,
+    "fn": 2,
+    "duplicates": 0,
+    "precision": 1.0,
+    "recall": 0.9355,
+    "f1": 0.9667,
+    "recall_by_group": {
+      "single": {
+        "gt": 17,
+        "detected": 16,
+        "recall": 0.9412
+      },
+      "touching": {
+        "gt": 8,
+        "detected": 8,
+        "recall": 1.0
+      },
+      "overlap": {
+        "gt": 6,
+        "detected": 5,
+        "recall": 0.8333
+      }
+    },
+    "missed": [
+      {
+        "gt_id": 12,
+        "t": 15.03,
+        "group": ""
+      },
+      {
+        "gt_id": 17,
+        "t": 28.18,
+        "group": "overlap"
+      }
+    ],
+    "false": [],
+    "raw": {
+      "gt_count": 32,
+      "predicted_count": 30,
+      "tp": 30,
+      "fp": 0,
+      "fn": 2,
+      "duplicates": 0,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "recall_by_group": {
+        "single": {
+          "gt": 18,
+          "detected": 17,
+          "recall": 0.9444
+        },
+        "touching": {
+          "gt": 8,
+          "detected": 8,
+          "recall": 1.0
+        },
+        "overlap": {
+          "gt": 6,
+          "detected": 5,
+          "recall": 0.8333
+        }
+      },
+      "missed": [
+        {
+          "gt_id": 12,
+          "t": 15.03,
+          "group": ""
+        },
+        {
+          "gt_id": 17,
+          "t": 28.18,
+          "group": "overlap"
+        }
+      ],
+      "false": []
+    },
+    "end_guard_s": 0.6,
+    "boundary_rule": "adjusted = events with t <= 49.36s (video end 49.96s minus 0.6s) for both GT and prediction; raw = all events"
+  },
+  "belt_speed": {
+    "unit": "px/s",
+    "note": "uncalibrated run: belt speed is in image px/s and cannot be compared with mm/s ground truth",
+    "status_accuracy": 0.9853,
+    "status_transitions": [
+      {
+        "gt_event": "RUNNING->STOPPED",
+        "t": 17.52,
+        "latency_s": 0.08
+      },
+      {
+        "gt_event": "STOPPED->RUNNING",
+        "t": 21.04,
+        "latency_s": 0.64
+      }
+    ]
+  },
+  "object_speed": {
+    "unit": "px/s",
+    "note": "uncalibrated run: object speeds are in image px/s (not comparable with mm/s ground truth)"
+  },
+  "timing": {
+    "note": "proc = rectify+detect+belt flow+tracking; loop = proc + read/decode + drawing + video/CSV writing",
+    "proc_ms_mean": 51.62,
+    "proc_ms_p95": 77.77,
+    "proc_fps": 19.4,
+    "loop_ms_mean": 102.12,
+    "loop_ms_p95": 147.63,
+    "loop_fps": 9.8,
+    "stage_ms_mean": {
+      "rectify": 2.64,
+      "detect": 37.88,
+      "belt_flow": 7.81,
+      "tracking": 3.28
+    }
+  }
+}

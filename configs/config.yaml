@@ -1,0 +1,124 @@
+# ============================================================================
+# Task 1 - Real-time conveyor belt counter : configuration
+# All distances are in millimetres (mm) unless the key says _px / _s.
+# When calibration is disabled, mm values are converted to pixels with
+# `uncalibrated.size_px_per_mm` (a rough hint used ONLY for size thresholds;
+# reported speeds are then in pixels/second, never in mm/s).
+# ============================================================================
+
+video:
+  fps_fallback: 25            # used when the source does not report its FPS
+
+# ---------------------------------------------------------------------------
+# Calibration (optional). 4 image points of a known rectangle on the belt
+# plane, in this order:  upstream-far, downstream-far, downstream-near,
+# upstream-near  (i.e. TL, TR, BR, BL when objects travel left -> right).
+# The points below match the synthetic camera in `generator.camera_quad`.
+# Use calibrate.py to click them for a real camera.
+# ---------------------------------------------------------------------------
+calibration:
+  enabled: true
+  image_points: [[180, 170], [830, 140], [900, 440], [70, 475]]
+  reference_resolution: [960, 540]   # resolution the points were clicked at
+  length_mm: 1200                    # real distance along the belt (TL->TR)
+  width_mm: 400                      # real distance across the belt (TL->BL)
+  px_per_mm: 0.5                     # resolution of the rectified processing view
+  margin_mm: 50                      # static strip (rails) kept above/below the belt
+                                     # -> used for camera-shake compensation
+
+uncalibrated:
+  roi_polygon: null                  # optional [[x,y],...] belt polygon in image px; null = full frame
+  proc_scale: 0.5                    # downscale factor for processing
+  belt_direction_deg: 0              # direction of travel in the image (0 = left->right)
+  size_px_per_mm: 0.4                # rough hint, ONLY for size thresholds
+
+illumination:
+  enabled: true
+  target_level: 110                  # belt brightness after normalisation (0-255)
+  block_mm: 20                       # lighting field resolution
+  min_coverage: 0.35                 # min. fraction of belt pixels for a block to be measured
+  smooth_blocks: 1.2                 # Gaussian smoothing of the block field (in blocks)
+
+detection:
+  blur_ksize: 5                      # pre-blur (odd) to suppress sensor noise
+  dark_weight: 0.35                  # weight of "darker than belt" (shadows!) in the distance
+  bright_weight: 1.0                 # weight of "brighter than belt"
+  chroma_weight: 1.6                 # weight of colour difference (a*, b*)
+  threshold_k: 6.0                   # threshold = max(min_threshold, k * robust sigma)
+  min_threshold: 16.0
+  open_kernel_mm: 10                 # removes specks, belt seams, thin noise
+  close_kernel_mm: 12                # fills small gaps / glare inside objects
+  min_area_mm2: 1000
+  max_area_mm2: 150000
+  edge_zone_mm: 20                   # objects inside this zone at entry/exit are "partially visible"
+  split:
+    enabled: true
+    method: convexity                # convexity (cut between concavities) | watershed
+    min_defect_depth_mm: 8           # convexity: a concavity must be at least this deep...
+    min_defect_depth_rel: 0.12       # ...and this fraction of the blob's equivalent radius
+    max_cut_rel: 1.6                 # cut length limit (x equivalent radius)
+    # --- watershed method only ---
+    min_blob_area_mm2: 4000          # only blobs larger than this are examined for splitting
+    peak_window_mm: 30               # local-maximum window on the distance transform
+    min_peak_radius_mm: 12           # a part must be at least this "thick" to become a marker
+    neck_ratio: 0.72                 # split only if the neck is narrower than ratio * smaller part
+    weak_neck_ratio: 0.9             # ...or if the neck is narrower than this AND
+    color_diff: 28.0                 #    the two parts differ this much in Lab colour
+
+belt_speed:
+  feature_mode: grid                 # grid (fast) | gftt (Shi-Tomasi corners)
+  grid_stride_px: 6
+  min_eig_threshold: 0.001           # LK rejects untextured points
+  max_features: 160
+  feature_quality: 0.01
+  feature_min_distance_px: 6
+  lk_window_px: 15
+  lk_levels: 3
+  fb_max_error_px: 0.8               # forward-backward consistency check
+  min_points: 10                     # fewer inlier points -> "LOW TEXTURE", hold last value
+  object_mask_dilate_mm: 14          # keep features away from object borders
+  camera_shake_compensation: true    # subtract motion of the static strip (calibrated mode)
+  smoothing_alpha: 0.35              # EMA on the belt speed
+  stop_speed: 6.0                    # mm/s (px/s uncalibrated): below -> candidate STOPPED
+  start_speed: 12.0                  # above -> candidate RUNNING (hysteresis)
+  status_window_s: 0.3               # status uses the mean raw speed over this window
+  stop_hold_s: 0.2
+  start_hold_s: 0.1
+
+tracking:
+  gate_mm: 45                        # max distance between prediction and detection
+  min_hits: 3                        # detections needed before a track is confirmed
+  max_coast_frames: 15               # frames a track may live without detection (belt moving)
+  max_lost_s: 20.0                   # absolute limit (also while the belt is stopped)
+  residual_alpha: 0.3                # how fast a track learns its slip relative to the belt
+  max_slip_fraction: 0.3             # learned slip is limited to this fraction of belt motion
+  count_line_fraction: 0.55          # position of the counting line along the belt (0..1)
+
+speed:
+  window_s: 0.4                      # least-squares window for per-object speed (lag vs noise)
+  min_points: 4
+  ema_alpha: 0.5
+
+dashboard:
+  inset: true                        # show the rectified processing view
+  inset_width: 300
+  show_mask: true
+
+output:
+  save_video: true
+  debug_every_s: 5.0                 # periodic debug frames
+  max_debug_frames: 40
+  debug_on_events: true              # also on stop/start transitions
+
+# ---------------------------------------------------------------------------
+# Synthetic CCTV generator
+# ---------------------------------------------------------------------------
+generator:
+  width: 960
+  height: 540
+  fps: 25
+  belt_length_mm: 1200
+  belt_width_mm: 400
+  rail_mm: 70
+  extension_mm: 260                  # belt visible beyond the calibrated section
+  camera_quad: [[180, 170], [830, 140], [900, 440], [70, 475]]

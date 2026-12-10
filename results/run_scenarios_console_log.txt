@@ -1,0 +1,131 @@
+[generator] normal: 600 frames, 17 objects scheduled -> normal.mp4 (69.3s)
+
+=== normal (600 frames, 23.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 12 | predicted 12 | TP 12 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 12 | predicted 12 | TP 12 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'single': {'gt': 12, 'detected': 12, 'recall': 1.0}}
+Belt     : MAE 1.11 mm/s (steady 1.11, changing None, stopped None, stopped>0.5s None) | MAPE running 0.74 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 1.43 mm/s (median 0.84, steady 1.43, changing None, stopped>0.5s None) | MAPE 0.96 % | within 10 %: 0.9972
+Slip     : belt-object GT 12.38 vs measured 12.29 (n=222)
+Timing   : processing 57.36 ms (17.4 FPS), full loop 100.13 ms (10.0 FPS)
+[generator] variable_speed: 750 frames, 23 objects scheduled -> variable_speed.mp4 (86.9s)
+
+=== variable_speed (750 frames, 29.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 16 | predicted 16 | TP 16 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 17 | predicted 17 | TP 17 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'single': {'gt': 16, 'detected': 16, 'recall': 1.0}}
+Belt     : MAE 1.92 mm/s (steady 1.1, changing 2.91, stopped None, stopped>0.5s None) | MAPE running 1.32 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 3.99 mm/s (median 2.52, steady 1.34, changing 7.23, stopped>0.5s None) | MAPE 2.8 % | within 10 %: 0.976
+Slip     : belt-object GT 12.25 vs measured 10.41 (n=395)
+Timing   : processing 48.63 ms (20.6 FPS), full loop 87.86 ms (11.4 FPS)
+[generator] stop_restart: 750 frames, 15 objects scheduled -> stop_restart.mp4 (93.5s)
+
+=== stop_restart (750 frames, 29.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 10 | predicted 10 | TP 10 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 11 | predicted 11 | TP 11 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'single': {'gt': 10, 'detected': 10, 'recall': 1.0}}
+Belt     : MAE 2.58 mm/s (steady 1.12, changing 7.36, stopped 1.26, stopped>0.5s 1.09) | MAPE running 2.77 %
+Status   : accuracy 0.9531 | transitions [{'gt_event': 'RUNNING->STOPPED', 't': 10.0, 'latency_s': 0.32}, {'gt_event': 'STOPPED->RUNNING', 't': 14.04, 'latency_s': 0.36}, {'gt_event': 'RUNNING->STOPPED', 't': 23.52, 'latency_s': 0.36}, {'gt_event': 'STOPPED->RUNNING', 't': 26.04, 'latency_s': 0.32}]
+Objects  : MAE 5.19 mm/s (median 1.15, steady 1.66, changing 18.75, stopped>0.5s 0.87) | MAPE 6.32 % | within 10 %: 0.7891
+Slip     : belt-object GT 10.4 vs measured 10.26 (n=546)
+Timing   : processing 43.48 ms (23.0 FPS), full loop 79.91 ms (12.5 FPS)
+[generator] close_spacing: 600 frames, 36 objects scheduled -> close_spacing.mp4 (88.3s)
+
+=== close_spacing (600 frames, 23.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 27 | predicted 27 | TP 27 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 28 | predicted 28 | TP 28 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'single': {'gt': 27, 'detected': 27, 'recall': 1.0}}
+Belt     : MAE 1.11 mm/s (steady 1.11, changing None, stopped None, stopped>0.5s None) | MAPE running 0.65 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 1.29 mm/s (median 0.78, steady 1.29, changing None, stopped>0.5s None) | MAPE 0.76 % | within 10 %: 0.9984
+Timing   : processing 52.13 ms (19.2 FPS), full loop 95.87 ms (10.4 FPS)
+[generator] touching_overlap: 750 frames, 30 objects scheduled -> touching_overlap.mp4 (102.8s)
+
+=== touching_overlap (750 frames, 29.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 22 | predicted 22 | TP 22 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 24 | predicted 24 | TP 24 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'overlap': {'gt': 8, 'detected': 8, 'recall': 1.0}, 'touching': {'gt': 6, 'detected': 6, 'recall': 1.0}, 'single': {'gt': 8, 'detected': 8, 'recall': 1.0}}
+Belt     : MAE 1.05 mm/s (steady 1.05, changing None, stopped None, stopped>0.5s None) | MAPE running 0.7 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 2.77 mm/s (median 1.11, steady 2.77, changing None, stopped>0.5s None) | MAPE 1.85 % | within 10 %: 0.9681
+Timing   : processing 49.32 ms (20.3 FPS), full loop 88.24 ms (11.3 FPS)
+[generator] colors_sizes: 650 frames, 21 objects scheduled -> colors_sizes.mp4 (84.5s)
+
+=== colors_sizes (650 frames, 25.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 15 | predicted 14 | TP 14 FP 0 FN 1 dup 0 | P 1.000 R 0.933 F1 0.966
+Count raw     : GT 16 | predicted 15 | TP 15 FP 0 FN 1 dup 0 | P 1.000 R 0.938 F1 0.968
+           recall by group: {'single': {'gt': 15, 'detected': 14, 'recall': 0.9333}}
+           missed: [{'gt_id': 14, 't': 22.29, 'group': ''}]
+Belt     : MAE 1.03 mm/s (steady 1.03, changing None, stopped None, stopped>0.5s None) | MAPE running 0.68 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 1.48 mm/s (median 0.83, steady 1.48, changing None, stopped>0.5s None) | MAPE 0.99 % | within 10 %: 0.9982
+Slip     : belt-object GT 15.14 vs measured 14.87 (n=129)
+Timing   : processing 46.22 ms (21.6 FPS), full loop 82.83 ms (12.1 FPS)
+[generator] lighting: 750 frames, 22 objects scheduled -> lighting.mp4 (114.0s)
+
+=== lighting (750 frames, 29.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 17 | predicted 17 | TP 17 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+Count raw     : GT 17 | predicted 17 | TP 17 FP 0 FN 0 dup 0 | P 1.000 R 1.000 F1 1.000
+           recall by group: {'single': {'gt': 13, 'detected': 13, 'recall': 1.0}, 'touching': {'gt': 4, 'detected': 4, 'recall': 1.0}}
+Belt     : MAE 1.64 mm/s (steady 1.64, changing None, stopped None, stopped>0.5s None) | MAPE running 1.09 %
+Status   : accuracy 1.0 | transitions []
+Objects  : MAE 2.19 mm/s (median 1.16, steady 2.19, changing None, stopped>0.5s None) | MAPE 1.46 % | within 10 %: 0.9871
+Slip     : belt-object GT 13.07 vs measured 13.16 (n=88)
+Timing   : processing 50.15 ms (19.9 FPS), full loop 88.06 ms (11.4 FPS)
+[generator] full_demo: 1250 frames, 38 objects scheduled -> full_demo.mp4 (158.1s)
+
+=== full_demo (1250 frames, 49.96 s, calibrated (mm/s)) ===
+Count adjusted: GT 31 | predicted 30 | TP 30 FP 0 FN 1 dup 0 | P 1.000 R 0.968 F1 0.984
+Count raw     : GT 32 | predicted 31 | TP 31 FP 0 FN 1 dup 0 | P 1.000 R 0.969 F1 0.984
+           recall by group: {'single': {'gt': 17, 'detected': 17, 'recall': 1.0}, 'touching': {'gt': 8, 'detected': 8, 'recall': 1.0}, 'overlap': {'gt': 6, 'detected': 5, 'recall': 0.8333}}
+           missed: [{'gt_id': 17, 't': 28.18, 'group': 'overlap'}]
+Belt     : MAE 2.43 mm/s (steady 1.58, changing 4.38, stopped 2.6, stopped>0.5s 2.38) | MAPE running 2.01 %
+Status   : accuracy 0.9845 | transitions [{'gt_event': 'RUNNING->STOPPED', 't': 17.52, 'latency_s': 0.4}, {'gt_event': 'STOPPED->RUNNING', 't': 21.04, 'latency_s': 0.36}]
+Objects  : MAE 4.61 mm/s (median 2.23, steady 2.39, changing 10.1, stopped>0.5s 2.13) | MAPE 3.83 % | within 10 %: 0.9204
+Slip     : belt-object GT 13.35 vs measured 15.21 (n=226)
+Timing   : processing 66.98 ms (14.9 FPS), full loop 119.86 ms (8.3 FPS)
+
+=== full_demo (1250 frames, 49.96 s, UNCALIBRATED (px/s)) ===
+Count adjusted: GT 31 | predicted 29 | TP 29 FP 0 FN 2 dup 0 | P 1.000 R 0.935 F1 0.967
+Count raw     : GT 32 | predicted 30 | TP 30 FP 0 FN 2 dup 0 | P 1.000 R 0.938 F1 0.968
+           recall by group: {'single': {'gt': 17, 'detected': 16, 'recall': 0.9412}, 'touching': {'gt': 8, 'detected': 8, 'recall': 1.0}, 'overlap': {'gt': 6, 'detected': 5, 'recall': 0.8333}}
+           missed: [{'gt_id': 12, 't': 15.03, 'group': ''}, {'gt_id': 17, 't': 28.18, 'group': 'overlap'}]
+Status   : accuracy 0.9853 | transitions [{'gt_event': 'RUNNING->STOPPED', 't': 17.52, 'latency_s': 0.08}, {'gt_event': 'STOPPED->RUNNING', 't': 21.04, 'latency_s': 0.64}]
+Timing   : processing 51.62 ms (19.4 FPS), full loop 102.12 ms (9.8 FPS)
+[generator] normal: 600 frames, 17 objects scheduled -> normal_s1011.mp4 (98.5s)
+  seed 1011: GT 12 pred 12 F1 1.000 belt MAE 1.07 obj MAE 1.41
+[generator] normal: 600 frames, 17 objects scheduled -> normal_s1028.mp4 (100.3s)
+  seed 1028: GT 12 pred 12 F1 1.000 belt MAE 0.98 obj MAE 1.51
+[generator] variable_speed: 750 frames, 20 objects scheduled -> variable_speed_s1012.mp4 (118.2s)
+  seed 1012: GT 14 pred 14 F1 1.000 belt MAE 1.92 obj MAE 4.18
+[generator] variable_speed: 750 frames, 20 objects scheduled -> variable_speed_s1029.mp4 (136.3s)
+  seed 1029: GT 14 pred 14 F1 1.000 belt MAE 1.97 obj MAE 4.25
+[generator] stop_restart: 750 frames, 17 objects scheduled -> stop_restart_s1013.mp4 (124.5s)
+  seed 1013: GT 12 pred 12 F1 1.000 belt MAE 2.51 obj MAE 5.91
+[generator] stop_restart: 750 frames, 17 objects scheduled -> stop_restart_s1030.mp4 (59.0s)
+  seed 1030: GT 13 pred 13 F1 1.000 belt MAE 2.6 obj MAE 6.0
+[generator] close_spacing: 600 frames, 38 objects scheduled -> close_spacing_s1014.mp4 (52.6s)
+  seed 1014: GT 28 pred 28 F1 1.000 belt MAE 1.09 obj MAE 1.93
+[generator] close_spacing: 600 frames, 38 objects scheduled -> close_spacing_s1031.mp4 (49.8s)
+  seed 1031: GT 28 pred 28 F1 1.000 belt MAE 1.07 obj MAE 1.49
+[generator] touching_overlap: 750 frames, 29 objects scheduled -> touching_overlap_s1015.mp4 (66.5s)
+  seed 1015: GT 23 pred 23 F1 1.000 belt MAE 1.02 obj MAE 1.42
+[generator] touching_overlap: 750 frames, 27 objects scheduled -> touching_overlap_s1032.mp4 (60.5s)
+  seed 1032: GT 21 pred 21 F1 1.000 belt MAE 1.11 obj MAE 1.83
+[generator] colors_sizes: 650 frames, 20 objects scheduled -> colors_sizes_s1016.mp4 (54.9s)
+  seed 1016: GT 13 pred 13 F1 1.000 belt MAE 1.04 obj MAE 1.31
+[generator] colors_sizes: 650 frames, 17 objects scheduled -> colors_sizes_s1033.mp4 (55.4s)
+  seed 1033: GT 12 pred 11 F1 0.957 belt MAE 1.18 obj MAE 1.66
+[generator] lighting: 750 frames, 22 objects scheduled -> lighting_s1017.mp4 (63.1s)
+  seed 1017: GT 17 pred 17 F1 1.000 belt MAE 1.51 obj MAE 1.98
+[generator] lighting: 750 frames, 23 objects scheduled -> lighting_s1034.mp4 (68.5s)
+  seed 1034: GT 16 pred 16 F1 1.000 belt MAE 1.54 obj MAE 1.8
+[generator] full_demo: 1250 frames, 41 objects scheduled -> full_demo_s1042.mp4 (130.0s)
+  seed 1042: GT 34 pred 34 F1 0.971 belt MAE 2.32 obj MAE 5.62
+[generator] full_demo: 1250 frames, 40 objects scheduled -> full_demo_s1059.mp4 (165.6s)
+  seed 1059: GT 34 pred 35 F1 0.986 belt MAE 2.39 obj MAE 4.9
+
+Report written to outputs\scenario_report.md
+exit=0
