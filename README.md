@@ -347,6 +347,29 @@ labelled box not split, shadow ignored, belt speed from a known shift, stopped b
 
 ---
 
-## 8. License
+## 8. How this project was developed
+
+This project was developed with substantial AI assistance. The code, tests and evaluation scripts were
+developed and run with assistance from an AI coding assistant (Claude, using Claude Code). The project
+documentation was also prepared with AI assistance, in working sessions directed by the repository owner,
+Gaurav Dhakad. The Co-Authored-By trailer in the commit history records this assistance and is why GitHub
+lists claude under Contributors.
+
+Gaurav Dhakad's role:
+
+- provided the Guardex AI assignment brief and set the constraints for the work: no fabricated results
+  and honest reporting of limitations;
+- reviewed and approved the technical plan before implementation started;
+- directed the follow-up work: the full scenario suite, the held-out random-seed evaluation, and the
+  honest reporting of failures and of the synthetic-only validation;
+- reviewed the final results and reports, confirmed the GitHub account, authorised publication, and
+  takes responsibility for the published content.
+
+The results in this README were produced by running the scripts in this repository; the tables were
+copied from the files those runs wrote to `results/`, where they can be checked.
+
+---
+
+## 9. License
 
 MIT — see [LICENSE](LICENSE).
